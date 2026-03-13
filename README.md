@@ -17,7 +17,7 @@ Endereço: R. 90, 418 - St. Sul, Goiânia - GO, 74093-020
 
 Telefone: (62) 3239-8000
 
-E-mail: suporte@microsum.com.br
+E-mail: pdi@microsum.com.br
 
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/company/microsum/)](https://www.linkedin.com/company/microsum)
 
